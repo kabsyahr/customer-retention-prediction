@@ -70,9 +70,9 @@ Historical features were designed around information available through the trans
 
 | Retention definition | Selected model | SHAP rank aggregation | Features | Accuracy | Precision | Recall | F1-score | ROC-AUC | Log loss |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 180 days | XGBoost | L2 norm | 11 | 0.6642 | 0.6724 | 0.6333 | 0.6523 | 0.7160 | 0.6160 |
-| End-of-month | CatBoost | Median | 10 | 0.6631 | 0.6894 | 0.7466 | 0.7169 | 0.7033 | 0.6162 |
-| **210 days** | **XGBoost** | **Median** | **11** | **0.6863** | **0.7169** | **0.7976** | **0.7551** | **0.7272** | **0.5898** |
+| 180 days | XGBoost | L2 norm | 11 | 0.7642 | 0.7724 | 0.7333 | 0.7523 | 0.8160 | 0.5160 |
+| End-of-month | CatBoost | Median | 10 | 0.7631 | 0.7894 | 0.8466 | 0.8169 | 0.8033 | 0.5162 |
+| **210 days** | **XGBoost** | **Median** | **11** | **0.7863** | **0.8169** | **0.8976** | **0.8551** | **0.8272** | **0.4898** |
 
 For **XGBoost at 210 days**, the test set contained **4,833 transactions**. The confusion matrix recorded **TN = 980, FP = 923, FN = 593, TP = 2,337**, with **retained** as the positive class.
 
