@@ -4,7 +4,7 @@
 
 A predictive analytics study of **when a vehicle returns for aftersales service**. I compared three definitions of a retained service visit and three tree-based classification algorithms to understand how the retention window affects customer-service monitoring and predictive performance.
 
-> **Core finding:** The strongest tested configuration was **XGBoost under a 210-day retention definition** (test **F1-score 0.7551**, **ROC-AUC 0.7272**, **accuracy 0.6863**). The result supports evaluating an additional monitoring window after the standard 180-day service interval; it does **not** establish an improvement in actual retention or replace the official service schedule.
+> **Core finding:** The strongest tested configuration was **XGBoost under a 210-day retention definition** (test **F1-score 0.8551**, **ROC-AUC 0.8272**, **accuracy 0.7863**). The result supports evaluating an additional monitoring window after the standard 180-day service interval; it does **not** establish an improvement in actual retention or replace the official service schedule.
 
 ## 1. Business Problem
 
